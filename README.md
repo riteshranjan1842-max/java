@@ -1,2 +1,2 @@
-# java
+# StudentDemo 
 DSA problems code 
